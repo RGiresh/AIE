@@ -1,0 +1,19 @@
+# Python
+___pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+
+# Models/data caches
+.cache/
+*.bin
+*.safetensors
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
