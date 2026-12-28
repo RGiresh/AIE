@@ -19,6 +19,10 @@ def attention(query, keys, values):
     output = [sum(w * v for w, v in zip(weights, value)) for value in zip(*values)]
     return output
 
+for scores in ([2, 0], [2, 2], [5, 0]):
+    w = softmax(scores)
+    print(scores, "--->", w, "--->", "sum ===", sum(w))
+
 query = [1, 0]
 keys = [[2, 0], [0, 1]] # trophy, suitcase
 values = [[1, 0], [0, 1]]
