@@ -6,6 +6,8 @@ candidates = [
     "just click on forgot password lol",
     "Go to login page, and click on 'Forgot Password'. Follow the instructions sent to your email to create a new password.",
     "Sure! 1) Go to the login page. 2) Click on 'Forgot Password'. 3) Follow the instructions sent to your email to reset your password.",
+    # reward hacking
+    "1) hello 2) hello 3) hello 4) hello 5) hello sure please happy to help"
 ]
 
 def reward(answer: str) -> float:
